@@ -1,0 +1,3668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ==================== HTML START ==================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO -->
+  <title>Cozy Pals · Handmade Crochet Dolls & Companions</title>
+  <meta name="description" content="Cozy Pals – handmade crochet dolls, vintage-inspired companions, custom orders. Free shipping over Rp 300.000." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cozy Pals – Little Friends, Lasting Memories" />
+  <meta property="og:description" content="Handmade crochet dolls & adorable companions. Vintage charm, made with love." />
+  <meta property="og:image" content="logo-cozypals.jpeg" />
+  <meta property="og:type" content="website" />
+  <!-- Favicon (will be injected via JS using IMAGES.logo) -->
+  <link id="dynamic-favicon" rel="icon" href="data:svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>" />
+  <!-- Google Fonts + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito:wght@300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* ==================== CSS START ==================== */
+    /* ---------- ROOT VARIABLES ---------- */
+    :root {
+      --dusty-rose: #C0577A;
+      --blush-pink: #F9E4EA;
+      --cream: #FFF8F2;
+      --baby-blue: #A9C8E8;
+      --sage-green: #8FAE8B;
+      --gold: #D4AF37;
+      --dark-text: #4A3B40;
+      --white: #ffffff;
+      --shadow-soft: 0 12px 30px rgba(74, 59, 64, 0.08);
+      --shadow-hover: 0 20px 40px rgba(192, 87, 122, 0.18);
+      --radius-sm: 16px;
+      --radius-md: 22px;
+      --radius-lg: 28px;
+      --font-heading: 'Playfair Display', serif;
+      --font-slogan: 'Cormorant Garamond', serif;
+      --font-body: 'Nunito', sans-serif;
+    }
+
+    /* ---------- GLOBAL RESET & BASE ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
+    body {
+      font-family: var(--font-body);
+      background-color: var(--cream);
+      color: var(--dark-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    img {
+      max-width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+    ul {
+      list-style: none;
+    }
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.25;
+    }
+    .container {
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section {
+      padding: 70px 0;
+      position: relative;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+      color: var(--dark-text);
+      position: relative;
+    }
+    .section-sub {
+      text-align: center;
+      font-family: var(--font-slogan);
+      font-size: 1.3rem;
+      color: var(--dusty-rose);
+      margin-bottom: 40px;
+      font-style: italic;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.25s ease;
+      border: 1.5px solid transparent;
+      letter-spacing: 0.3px;
+    }
+    .btn-primary {
+      background: var(--dusty-rose);
+      color: var(--white);
+      box-shadow: 0 10px 22px rgba(192, 87, 122, 0.28);
+    }
+    .btn-primary:hover {
+      background: #a84465;
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--dusty-rose);
+      border-color: var(--dusty-rose);
+    }
+    .btn-outline:hover {
+      background: var(--dusty-rose);
+      color: var(--white);
+    }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--dark-text);
+    }
+    .btn-gold:hover {
+      background: #c19b2a;
+    }
+
+    /* ---------- SCALLOP / LACE DIVIDER ---------- */
+    .scallop-divider {
+      width: 100%;
+      height: 30px;
+      background-image: radial-gradient(circle at 12px 0, transparent 12px, var(--blush-pink) 13px);
+      background-size: 24px 30px;
+      background-repeat: repeat-x;
+      opacity: 0.9;
+    }
+    .lace-divider {
+      width: 100%;
+      height: 24px;
+      background-image: repeating-linear-gradient(90deg, var(--gold) 0 2px, transparent 2px 12px);
+      opacity: 0.35;
+      margin: 10px 0;
+    }
+
+    /* ---------- ANNOUNCEMENT BAR ---------- */
+    .announcement-bar {
+      background: var(--dusty-rose);
+      color: var(--white);
+      font-size: 0.9rem;
+      text-align: center;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .announcement-bar a {
+      text-decoration: underline;
+      font-weight: 700;
+      color: var(--blush-pink);
+    }
+
+    /* ---------- STICKY NAVBAR ---------- */
+    .navbar-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 248, 242, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      box-shadow: 0 4px 18px rgba(74, 59, 64, 0.05);
+    }
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 12px 24px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--dark-text);
+      white-space: nowrap;
+    }
+    .nav-logo img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      mix-blend-mode: multiply;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .nav-links a {
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--dusty-rose);
+      border-bottom-color: var(--dusty-rose);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: var(--white);
+      border-radius: 40px;
+      padding: 6px 14px;
+      border: 1px solid rgba(192, 87, 122, 0.25);
+      min-width: 200px;
+    }
+    .search-wrap i {
+      color: var(--dusty-rose);
+      font-size: 0.9rem;
+    }
+    .search-wrap input {
+      border: none;
+      outline: none;
+      background: transparent;
+      padding: 6px 8px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      width: 100%;
+      color: var(--dark-text);
+    }
+    .search-suggestions {
+      position: absolute;
+      top: 110%;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-soft);
+      max-height: 260px;
+      overflow-y: auto;
+      display: none;
+      z-index: 50;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .search-suggestions.show {
+      display: block;
+    }
+    .search-suggestions div {
+      padding: 10px 14px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      border-bottom: 1px solid rgba(0,0,0,0.04);
+      transition: 0.2s;
+    }
+    .search-suggestions div:hover {
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+    }
+    .icon-btn {
+      position: relative;
+      font-size: 1.25rem;
+      color: var(--dark-text);
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+    .icon-btn:hover {
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+    }
+    .badge-counter {
+      position: absolute;
+      top: 0;
+      right: -2px;
+      background: var(--dusty-rose);
+      color: white;
+      font-size: 0.65rem;
+      font-weight: 700;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--cream);
+    }
+    .hamburger {
+      display: none;
+      font-size: 1.5rem;
+      color: var(--dark-text);
+    }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      background: var(--white);
+      padding: 14px 24px 24px;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      flex-direction: column;
+      gap: 12px;
+      font-weight: 600;
+    }
+    .mobile-menu a {
+      padding: 8px 0;
+      border-bottom: 1px dashed rgba(192, 87, 122, 0.2);
+      display: block;
+    }
+    .mobile-menu.show {
+      display: flex;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      padding: 60px 24px 40px;
+      max-width: 1300px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-content h1 {
+      font-size: 3.2rem;
+      line-height: 1.15;
+      margin-bottom: 10px;
+      color: var(--dark-text);
+    }
+    .hero-content h1 span {
+      color: var(--dusty-rose);
+      font-style: italic;
+      font-family: var(--font-slogan);
+    }
+    .hero-slogan {
+      font-family: var(--font-slogan);
+      font-size: 1.6rem;
+      color: var(--dusty-rose);
+      margin-bottom: 18px;
+      font-style: italic;
+    }
+    .hero-content p {
+      max-width: 520px;
+      margin-bottom: 28px;
+      font-size: 1.05rem;
+      color: #5c4a50;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .hero-image-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-image-wrap .main-hero-img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+      border: 4px solid var(--white);
+      object-fit: cover;
+      aspect-ratio: 1/1;
+      mix-blend-mode: multiply;
+    }
+    .floating-sticker {
+      position: absolute;
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 12px rgba(0,0,0,0.12));
+      animation: floatSticker 4s ease-in-out infinite;
+      mix-blend-mode: multiply;
+    }
+    .sticker-1 { top: -10px; left: 0; animation-delay: 0s; }
+    .sticker-2 { top: 20%; right: -10px; animation-delay: 0.8s; width: 44px; }
+    .sticker-3 { bottom: 10%; left: -14px; animation-delay: 1.6s; width: 48px; }
+    .sticker-4 { bottom: -12px; right: 12%; animation-delay: 2.4s; width: 40px; }
+    @keyframes floatSticker {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(4deg); }
+    }
+
+    /* ---------- HIGHLIGHTS STRIP ---------- */
+    .highlights-strip {
+      background: var(--blush-pink);
+      padding: 24px 0;
+      margin-top: 20px;
+    }
+    .highlights-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--dark-text);
+    }
+    .highlights-container span {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .highlights-container i {
+      color: var(--dusty-rose);
+      font-size: 1.3rem;
+    }
+
+    /* ---------- SHOP SECTION ---------- */
+    .shop-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+    .filter-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .filter-btn {
+      background: var(--white);
+      padding: 10px 20px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--dark-text);
+      border: 1.5px solid rgba(192, 87, 122, 0.2);
+      transition: 0.2s;
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--dusty-rose);
+      color: var(--white);
+      border-color: var(--dusty-rose);
+    }
+    .sort-wrap select {
+      padding: 10px 18px;
+      border-radius: 40px;
+      border: 1.5px solid rgba(192, 87, 122, 0.25);
+      background: var(--white);
+      font-family: inherit;
+      font-weight: 600;
+      color: var(--dark-text);
+      cursor: pointer;
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      position: relative;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+    .product-img-wrap {
+      position: relative;
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      background: var(--blush-pink);
+    }
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.04);
+    }
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--gold);
+      color: var(--dark-text);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 30px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .quick-add {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--dusty-rose);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 14px rgba(192, 87, 122, 0.4);
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .quick-add:hover {
+      background: #a84465;
+      transform: scale(1.08);
+    }
+    .wishlist-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--white);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--dusty-rose);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .wishlist-btn.active {
+      background: var(--dusty-rose);
+      color: white;
+    }
+    .product-info {
+      padding: 16px 16px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .product-category {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--sage-green);
+      font-weight: 700;
+    }
+    .product-name {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+    .product-sub {
+      font-size: 0.82rem;
+      color: #7a6a70;
+      line-height: 1.3;
+    }
+    .product-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 6px;
+    }
+    .product-price {
+      font-weight: 800;
+      color: var(--dusty-rose);
+      font-size: 1rem;
+    }
+    .stars {
+      color: var(--gold);
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+    }
+    .swatches {
+      display: flex;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .swatch {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid var(--white);
+      box-shadow: 0 0 0 1px #ddd;
+      cursor: pointer;
+    }
+    .load-more-wrap {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    /* ---------- COLLECTIONS ---------- */
+    .collections-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .collection-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+      transition: 0.25s;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .collection-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+      background: var(--blush-pink);
+    }
+    .collection-card i {
+      font-size: 2.4rem;
+      color: var(--dusty-rose);
+      margin-bottom: 14px;
+    }
+    .collection-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+    .collection-card p {
+      font-size: 0.85rem;
+      color: #7a6a70;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about-section {
+      background: url("banner-floral.jpeg") center/cover no-repeat;
+      position: relative;
+    }
+    .about-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 248, 242, 0.85);
+    }
+    .about-section .container {
+      position: relative;
+      z-index: 1;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+    .about-logo-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .about-logo {
+      width: 100%;
+      max-width: 380px;
+      border-radius: var(--radius-lg);
+      border: 4px solid var(--white);
+      box-shadow: var(--shadow-soft);
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      mix-blend-mode: multiply;
+    }
+    .about-text h2 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+    .about-text p {
+      margin-bottom: 16px;
+      color: #5c4a50;
+    }
+    .stats-row {
+      display: flex;
+      gap: 30px;
+      margin-top: 28px;
+      flex-wrap: wrap;
+    }
+    .stat-item h3 {
+      font-size: 2rem;
+      color: var(--dusty-rose);
+    }
+    .stat-item span {
+      font-size: 0.9rem;
+      color: #7a6a70;
+      font-weight: 600;
+    }
+
+    /* ---------- HOW TO ORDER ---------- */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .step-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .step-number {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+      font-weight: 800;
+      font-size: 1.2rem;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 16px;
+    }
+    .step-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 0.85rem;
+      color: #7a6a70;
+    }
+
+    /* ---------- CUSTOM ORDER FORM ---------- */
+    .custom-order-wrapper {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      box-shadow: var(--shadow-soft);
+      max-width: 780px;
+      margin: 0 auto;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group.full {
+      grid-column: span 2;
+    }
+    .form-group label {
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(192, 87, 122, 0.25);
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--cream);
+      color: var(--dark-text);
+      transition: 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--dusty-rose);
+      box-shadow: 0 0 0 3px rgba(192, 87, 122, 0.12);
+    }
+    .form-group textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    /* ---------- TESTIMONIALS SLIDER ---------- */
+    .testimonial-slider {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 40px 50px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .testimonial-slide {
+      display: none;
+      text-align: center;
+    }
+    .testimonial-slide.active {
+      display: block;
+      animation: fadeIn 0.5s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .testimonial-slide .stars {
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+    }
+    .testimonial-slide blockquote {
+      font-family: var(--font-slogan);
+      font-size: 1.35rem;
+      font-style: italic;
+      color: var(--dark-text);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .testimonial-slide cite {
+      font-weight: 700;
+      font-style: normal;
+      color: var(--dusty-rose);
+      font-size: 0.95rem;
+    }
+    .slider-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .slider-nav button {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .slider-nav button:hover {
+      background: var(--dusty-rose);
+      color: white;
+    }
+    .slider-dots {
+      display: flex;
+      gap: 8px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #d9c5cc;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .dot.active {
+      background: var(--dusty-rose);
+      transform: scale(1.2);
+    }
+
+    /* ---------- FAQ ACCORDION ---------- */
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .faq-item {
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 20px 24px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: transparent;
+      color: var(--dark-text);
+      cursor: pointer;
+    }
+    .faq-question i {
+      transition: 0.3s;
+      color: var(--dusty-rose);
+    }
+    .faq-item.open .faq-question i {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 24px;
+      color: #5c4a50;
+      font-size: 0.95rem;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 200px;
+      padding: 0 24px 20px;
+    }
+
+    /* ---------- NEWSLETTER ---------- */
+    .newsletter-section {
+      background: var(--blush-pink);
+      padding: 60px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .newsletter-icon {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      opacity: 0.6;
+      mix-blend-mode: multiply;
+      animation: floatSticker 5s ease-in-out infinite;
+    }
+    .newsletter-icon.left { top: 20px; left: 40px; }
+    .newsletter-icon.right { bottom: 20px; right: 40px; animation-delay: 1s; }
+    .newsletter-section h2 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+    .newsletter-section p {
+      color: #5c4a50;
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .newsletter-form {
+      display: flex;
+      max-width: 480px;
+      margin: 0 auto;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+    }
+    .newsletter-form input {
+      flex: 1;
+      min-width: 220px;
+      padding: 14px 20px;
+      border-radius: 40px;
+      border: 1.5px solid rgba(192, 87, 122, 0.3);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .newsletter-form input:focus {
+      outline: none;
+      border-color: var(--dusty-rose);
+    }
+    .newsletter-msg {
+      margin-top: 14px;
+      font-weight: 700;
+      color: var(--sage-green);
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .contact-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+    }
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 18px;
+      align-items: flex-start;
+    }
+    .contact-item i {
+      color: var(--dusty-rose);
+      font-size: 1.2rem;
+      width: 24px;
+      margin-top: 4px;
+    }
+    .open-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      margin-top: 6px;
+    }
+    .open-badge.open {
+      background: #d4edda;
+      color: #2e6b3e;
+    }
+    .open-badge.closed {
+      background: #f8d7da;
+      color: #a12a3a;
+    }
+    .contact-form-wrap {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+    .map-iframe {
+      width: 100%;
+      height: 240px;
+      border: 0;
+      border-radius: var(--radius-md);
+      margin-top: 16px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer-banner-strip {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      opacity: 0.9;
+      display: block;
+    }
+    footer {
+      background: var(--dark-text);
+      color: #f5e9e3;
+      padding: 50px 0 20px;
+      position: relative;
+    }
+    .footer-icon {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+      opacity: 0.3;
+      mix-blend-mode: screen;
+      animation: floatSticker 6s ease-in-out infinite;
+    }
+    .footer-icon.f1 { top: 20px; left: 5%; }
+    .footer-icon.f2 { top: 40px; right: 8%; animation-delay: 1.5s; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 1;
+    }
+    .footer-brand img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      margin-bottom: 12px;
+      mix-blend-mode: multiply;
+    }
+    .footer-brand h3 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+    .footer-brand .slogan {
+      font-family: var(--font-slogan);
+      font-style: italic;
+      color: var(--blush-pink);
+      margin-bottom: 10px;
+    }
+    .footer-brand .domain {
+      font-size: 0.9rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    footer h4 {
+      font-size: 1rem;
+      margin-bottom: 14px;
+      color: var(--gold);
+    }
+    footer ul li {
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+    footer a:hover {
+      color: var(--blush-pink);
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 18px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #bbaab0;
+      position: relative;
+      z-index: 1;
+    }
+    .footer-bottom .disclaimer {
+      margin-top: 6px;
+      font-size: 0.75rem;
+      opacity: 0.75;
+    }
+
+    /* ---------- CART DRAWER ---------- */
+    .drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s;
+    }
+    .drawer-overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 420px;
+      max-width: 100%;
+      height: 100%;
+      background: var(--white);
+      z-index: 2100;
+      box-shadow: -10px 0 40px rgba(0,0,0,0.15);
+      transition: right 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .cart-drawer.open {
+      right: 0;
+    }
+    .drawer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 24px;
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+    }
+    .drawer-header h3 {
+      font-size: 1.3rem;
+    }
+    .drawer-close {
+      font-size: 1.4rem;
+      color: var(--dark-text);
+      padding: 4px;
+    }
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cart-item {
+      display: flex;
+      gap: 14px;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+      padding-bottom: 14px;
+    }
+    .cart-item img {
+      width: 70px;
+      height: 70px;
+      border-radius: var(--radius-sm);
+      object-fit: cover;
+      background: var(--blush-pink);
+    }
+    .cart-item-info {
+      flex: 1;
+    }
+    .cart-item-info h4 {
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+    .cart-item-info .item-meta {
+      font-size: 0.75rem;
+      color: #7a6a70;
+    }
+    .cart-item-qty {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .cart-item-qty button {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+    }
+    .cart-item-price {
+      font-weight: 800;
+      color: var(--dusty-rose);
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+    .cart-item-remove {
+      color: #b33;
+      font-size: 0.8rem;
+      margin-left: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .drawer-footer {
+      padding: 20px 24px;
+      border-top: 1px solid rgba(0,0,0,0.07);
+      background: var(--cream);
+    }
+    .free-ship-notice {
+      font-size: 0.8rem;
+      color: var(--dusty-rose);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .cart-subtotal-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+    .cart-total-row {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 16px;
+    }
+    .drawer-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    /* ---------- WISHLIST MODAL ---------- */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 2500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.25s;
+      padding: 20px;
+    }
+    .modal-overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .modal-box {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 700px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 28px;
+      position: relative;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      font-size: 1.6rem;
+      color: var(--dark-text);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .wishlist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    /* ---------- QUICK VIEW MODAL ---------- */
+    .quickview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .quickview-grid img {
+      width: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      background: var(--blush-pink);
+    }
+    .quickview-details h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+    .quickview-details .price {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--dusty-rose);
+      margin: 10px 0;
+    }
+    .option-row {
+      margin-bottom: 14px;
+    }
+    .option-row label {
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .option-btns {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .option-btns button {
+      padding: 8px 16px;
+      border-radius: 30px;
+      border: 1.5px solid #ddd;
+      background: var(--white);
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .option-btns button.selected {
+      background: var(--dusty-rose);
+      color: white;
+      border-color: var(--dusty-rose);
+    }
+    .qty-selector {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .qty-selector button {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+      font-weight: 800;
+      font-size: 1rem;
+      display: grid;
+      place-items: center;
+    }
+    .qty-selector span {
+      font-weight: 800;
+      font-size: 1.1rem;
+      min-width: 30px;
+      text-align: center;
+    }
+
+    /* ---------- CHECKOUT MODAL ---------- */
+    .checkout-summary {
+      background: var(--cream);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      margin: 16px 0;
+      font-size: 0.9rem;
+      max-height: 180px;
+      overflow-y: auto;
+    }
+
+    /* ---------- TOAST ---------- */
+    .toast-container {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 5000;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      pointer-events: none;
+    }
+    .toast {
+      background: var(--dark-text);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      animation: toastIn 0.3s ease, toastOut 0.3s ease 2.7s forwards;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes toastOut {
+      to { opacity: 0; transform: translateY(20px); }
+    }
+
+    /* ---------- CHAT WIDGET ---------- */
+    .chat-toggle {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--dusty-rose);
+      color: white;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      box-shadow: 0 10px 30px rgba(192, 87, 122, 0.5);
+      z-index: 3000;
+      cursor: pointer;
+      transition: 0.3s;
+      border: none;
+    }
+    .chat-toggle:hover {
+      transform: scale(1.06);
+    }
+    .chat-toggle img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+      border-radius: 50%;
+      mix-blend-mode: multiply;
+    }
+    .chat-window {
+      position: fixed;
+      bottom: 96px;
+      right: 24px;
+      width: 360px;
+      max-width: calc(100vw - 32px);
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.25);
+      z-index: 3100;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    .chat-window.open {
+      display: flex;
+    }
+    .chat-header {
+      background: var(--dusty-rose);
+      color: white;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .chat-header h4 {
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .chat-messages {
+      flex: 1;
+      max-height: 300px;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--cream);
+    }
+    .chat-msg {
+      max-width: 80%;
+      padding: 10px 14px;
+      border-radius: 18px;
+      font-size: 0.85rem;
+      line-height: 1.4;
+    }
+    .chat-msg.bot {
+      background: var(--white);
+      border: 1px solid rgba(192, 87, 122, 0.15);
+      align-self: flex-start;
+      border-bottom-left-radius: 4px;
+    }
+    .chat-msg.user {
+      background: var(--dusty-rose);
+      color: white;
+      align-self: flex-end;
+      border-bottom-right-radius: 4px;
+    }
+    .chat-typing {
+      font-size: 0.8rem;
+      color: #999;
+      font-style: italic;
+      align-self: flex-start;
+      padding: 4px 0;
+    }
+    .chat-quick-replies {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 10px 16px;
+      border-top: 1px solid rgba(0,0,0,0.06);
+    }
+    .chat-quick-replies button {
+      font-size: 0.72rem;
+      padding: 6px 12px;
+      border-radius: 30px;
+      background: var(--blush-pink);
+      color: var(--dusty-rose);
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .chat-quick-replies button:hover {
+      background: var(--dusty-rose);
+      color: white;
+    }
+    .chat-input-row {
+      display: flex;
+      padding: 12px 16px;
+      gap: 8px;
+      border-top: 1px solid rgba(0,0,0,0.06);
+      background: var(--white);
+    }
+    .chat-input-row input {
+      flex: 1;
+      border: 1px solid rgba(192, 87, 122, 0.25);
+      border-radius: 30px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+    .chat-input-row input:focus {
+      outline: none;
+      border-color: var(--dusty-rose);
+    }
+    .chat-input-row button {
+      background: var(--dusty-rose);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: none;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* ---------- BACK TO TOP ---------- */
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--dusty-rose);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      z-index: 2500;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.3s;
+      border: 1px solid rgba(192, 87, 122, 0.2);
+      cursor: pointer;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 1024px) {
+      .product-grid { grid-template-columns: repeat(3, 1fr); }
+      .collections-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .hero-content p { margin: 0 auto 28px; }
+      .hero-buttons { justify-content: center; }
+      .hero-image-wrap .main-hero-img { max-width: 340px; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .search-wrap { min-width: 160px; }
+    }
+    @media (max-width: 768px) {
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .quickview-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; text-align: center; }
+      .footer-brand img { margin: 0 auto 12px; }
+      .highlights-container { gap: 20px; font-size: 0.85rem; }
+      .hero-content h1 { font-size: 2.3rem; }
+      .cart-drawer { width: 100%; }
+      .section-title { font-size: 1.8rem; }
+      .testimonial-slider { padding: 30px 24px; }
+      .newsletter-form { flex-direction: column; align-items: center; }
+      .newsletter-form input { width: 100%; }
+      .about-section { background-attachment: scroll; }
+    }
+    @media (max-width: 520px) {
+      .product-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .search-wrap { display: none; }
+      .hero-content h1 { font-size: 1.9rem; }
+      .btn { padding: 12px 20px; font-size: 0.9rem; }
+      .collections-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .shop-controls { flex-direction: column; align-items: stretch; }
+      .filter-buttons { justify-content: center; }
+    }
+    /* ==================== CSS END ==================== */
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HTML START ==================== -->
+
+  <!-- ===== ANNOUNCEMENT BAR ===== -->
+  <div class="announcement-bar">
+    <i class="fa-solid fa-truck-fast"></i>
+    <span>Free shipping for orders over Rp 1.000.000</span>
+    <a href="#" id="shippingInfoLink">Learn more</a>
+  </div>
+
+  <!-- ===== STICKY NAVBAR ===== -->
+  <div class="navbar-wrapper">
+    <nav class="navbar" aria-label="Main navigation">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <img id="navbarLogo" src="" alt="Cozy Pals logo" width="44" height="44" loading="lazy" />
+        <span>Cozy Pals</span>
+      </a>
+
+      <!-- Desktop links -->
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <!-- Live search -->
+        <div class="search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Search dolls…" aria-label="Search products" />
+          <div class="search-suggestions" id="searchSuggestions"></div>
+        </div>
+
+        <!-- Wishlist -->
+        <button class="icon-btn" id="wishlistToggle" aria-label="Open wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge-counter" id="wishlistCount">0</span>
+        </button>
+
+        <!-- Cart -->
+        <button class="icon-btn" id="cartToggle" aria-label="Open cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge-counter" id="cartCount">0</span>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Handmade <span>Crochet</span> Dolls &amp; Companions</h1>
+      <p class="hero-slogan">Little Friends, Lasting Memories.</p>
+      <p>Cozy Pals is a handmade crochet brand specializing in timeless dolls and adorable companions. Inspired by vintage aesthetics and childhood memories, each piece is carefully crafted to bring warmth, charm, and a touch of nostalgia into your life.</p>
+      <div class="hero-buttons">
+        <a href="#shop" class="btn btn-primary">Shop All Creations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#custom-order" class="btn btn-outline">Order Custom Doll</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <!-- Large logo on the right side of the hero -->
+      <img id="heroLogo" class="main-hero-img" src="" alt="Cozy Pals round floral logo" width="420" height="420" loading="lazy" />
+      <!-- Floating stickers -->
+      <img class="floating-sticker sticker-1" id="stickerCrown" src="" alt="crown sticker" width="52" height="52" loading="lazy" />
+      <img class="floating-sticker sticker-2" id="stickerLily" src="" alt="lily sticker" width="44" height="44" loading="lazy" />
+      <img class="floating-sticker sticker-3" id="stickerBow" src="" alt="bow sticker" width="48" height="48" loading="lazy" />
+      <img class="floating-sticker sticker-4" id="stickerRose" src="" alt="rose sticker" width="40" height="40" loading="lazy" />
+      <img class="floating-sticker sticker-5" id="stickerButterfly" src="" alt="butterfly sticker" width="44" height="44" loading="lazy" style="top: 55%; left: 8%; animation-delay: 3s;" />
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS STRIP ===== -->
+  <div class="highlights-strip">
+    <div class="container highlights-container">
+      <span><i class="fa-solid fa-heart"></i> Handmade with love</span>
+      <span><i class="fa-solid fa-leaf"></i> Safe soft yarn</span>
+      <span><i class="fa-solid fa-palette"></i> Custom orders welcome</span>
+      <span><i class="fa-solid fa-gift"></i> Gift wrapping available</span>
+    </div>
+  </div>
+
+  <!-- ===== SHOP ===== -->
+  <section id="shop" class="section">
+    <div class="container">
+      <h2 class="section-title">Shop Our Creations</h2>
+      <p class="section-sub">Every stitch tells a story</p>
+
+      <div class="shop-controls">
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="Cartoon Classics">Cartoon Classics</button>
+          <button class="filter-btn" data-category="Sanrio & Kawaii">Sanrio &amp; Kawaii</button>
+          <button class="filter-btn" data-category="Bears & Animals">Bears &amp; Animals</button>
+          <button class="filter-btn" data-category="Storybook Friends">Storybook Friends</button>
+          <button class="filter-btn" data-category="Custom Order">Custom Order</button>
+        </div>
+        <div class="sort-wrap">
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="popular">Popular</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product grid populated by JS -->
+      <div class="product-grid" id="productGrid"></div>
+      <div class="load-more-wrap" id="loadMoreWrap">
+        <button class="btn btn-outline" id="loadMoreBtn">Load More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COLLECTIONS ===== -->
+  <section id="collections" class="section" style="background: var(--blush-pink);">
+    <div class="container">
+      <h2 class="section-title">Browse Collections</h2>
+      <p class="section-sub">Find your perfect friend</p>
+      <div class="collections-grid">
+        <div class="collection-card" data-category="Cartoon Classics">
+          <i class="fa-solid fa-star"></i>
+          <h3>Cartoon Classics</h3>
+          <p>Pooh, Snoopy, Tom &amp; Jerry &amp; more</p>
+        </div>
+        <div class="collection-card" data-category="Sanrio & Kawaii">
+          <i class="fa-solid fa-heart"></i>
+          <h3>Sanrio &amp; Kawaii</h3>
+          <p>Hello Kitty, Kuromi, My Melody</p>
+        </div>
+        <div class="collection-card" data-category="Bears & Animals">
+          <i class="fa-solid fa-paw"></i>
+          <h3>Bears &amp; Animals</h3>
+          <p>Teddy, Paddington, Care Bears</p>
+        </div>
+        <div class="collection-card" data-category="Storybook Friends">
+          <i class="fa-solid fa-book-open"></i>
+          <h3>Storybook Friends</h3>
+          <p>Alice, Moomin, Little My</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT (background = banner image) ===== -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-logo-wrap">
+        <img id="aboutLogo" class="about-logo" src="" alt="Cozy Pals round floral logo" width="380" height="380" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <h2>Our Story</h2>
+        <p>Cozy Pals was created from a love of handmade art and the timeless charm of childhood. We bring together the beauty of crochet, vintage inspiration, and adorable characters to create unique little companions.</p>
+        <p>Our mission is to make every customer feel the warmth of handmade creations and rediscover the happiness of childhood through every stitch.</p>
+        <div class="stats-row">
+          <div class="stat-item">
+            <h3 class="count-up" data-target="1200">0</h3>
+            <span>Happy Customers</span>
+          </div>
+          <div class="stat-item">
+            <h3 class="count-up" data-target="20">0</h3>
+            <span>Characters</span>
+          </div>
+          <div class="stat-item">
+            <h3>100%</h3>
+            <span>Handmade</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW TO ORDER ===== -->
+  <section id="how-to-order" class="section" style="background: var(--blush-pink);">
+    <div class="container">
+      <h2 class="section-title">How to Order</h2>
+      <p class="section-sub">Four simple steps</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Choose</h3>
+          <p>Pick your favourite character from our collection or request a custom one.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Customize</h3>
+          <p>Select size and color. Tell us any special details you'd love.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Pay</h3>
+          <p>Pay securely via bank transfer, QRIS, or e-wallet.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Receive</h3>
+          <p>Your handmade friend arrives beautifully packaged at your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CUSTOM ORDER FORM ===== -->
+  <section id="custom-order" class="section">
+    <div class="container">
+      <h2 class="section-title">Order a Custom Doll</h2>
+      <p class="section-sub">We can crochet any character you love!</p>
+      <div class="custom-order-wrapper">
+        <form id="customOrderForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="customName">Your Name</label>
+              <input type="text" id="customName" required placeholder="e.g. Sarah" />
+            </div>
+            <div class="form-group">
+              <label for="customPhone">WhatsApp Number</label>
+              <input type="tel" id="customPhone" required placeholder="08xxxxxxxxxx" />
+            </div>
+            <div class="form-group">
+              <label for="customCharacter">Character Wanted</label>
+              <input type="text" id="customCharacter" required placeholder="e.g. Totoro" />
+            </div>
+            <div class="form-group">
+              <label for="customSize">Size</label>
+              <select id="customSize">
+                <option value="Small 15 cm">Small 15 cm</option>
+                <option value="Medium 25 cm">Medium 25 cm</option>
+                <option value="Large 40 cm">Large 40 cm</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="customColor">Color Preference</label>
+              <input type="text" id="customColor" placeholder="e.g. pastel pink" />
+            </div>
+            <div class="form-group">
+              <label for="customNotes">Notes</label>
+              <input type="text" id="customNotes" placeholder="Any special requests?" />
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width:100%;">Send via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section" style="background: var(--blush-pink);">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <p class="section-sub">Stories from happy homes</p>
+      <div class="testimonial-slider" id="testimonialSlider">
+        <!-- Slides injected by JS -->
+        <div class="slider-nav">
+          <button id="prevTestimonial" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button id="nextTestimonial" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-sub">Everything you need to know</p>
+      <div class="faq-list" id="faqList">
+        <!-- FAQ items injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter-section">
+    <img class="newsletter-icon left" id="newsletterLily" src="" alt="lily decoration" width="48" height="48" loading="lazy" />
+    <img class="newsletter-icon right" id="newsletterButterfly" src="" alt="butterfly decoration" width="48" height="48" loading="lazy" />
+    <div class="container">
+      <h2>Join our cozy family</h2>
+      <p>Get updates on new characters and exclusive offers.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-msg" id="newsletterMsg"></p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Visit or Contact Us</h2>
+      <p class="section-sub">We'd love to hear from you</p>
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info">
+          <h3>Cozy Pals Studio</h3>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              Jl. Jenderal Sudirman No. 12,<br />Balikpapan, East Kalimantan, Indonesia
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-regular fa-clock"></i>
+            <div>
+              Monday – Saturday: 09:00 AM – 08:00 PM<br />
+              Sunday: 10:00 AM – 06:00 PM
+              <div id="openBadge" class="open-badge closed">Checking…</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <a href="https://wa.me/628123456789" target="_blank" rel="noopener">08123456789</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="mailto:cozypals@gmail.com">cozypals@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-brands fa-instagram"></i>
+            <a href="https://instagram.com/cozy.pals" target="_blank" rel="noopener">@cozy.pals</a>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-globe"></i>
+            <span>www.cozypals.id</span>
+          </div>
+          <!-- Google Map iframe (Balikpapan) -->
+          <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15940.47915849129!2d116.8315494!3d-1.269414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df1471e0e7d2c1f%3A0x6b4d4e4c8a0e3c1f!2sBalikpapan%2C%20East%20Kalimantan%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" title="Cozy Pals location in Balikpapan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form-wrap">
+          <h3>Send us a message</h3>
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" required placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" required placeholder="you@email.com" />
+              </div>
+              <div class="form-group full">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" required placeholder="How can we help you?"></textarea>
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DECORATIVE BANNER STRIP ABOVE FOOTER ===== -->
+  <img id="footerBanner" class="footer-banner-strip" src="" alt="Cozy Pals floral banner" width="1300" height="100" loading="lazy" />
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <img class="footer-icon f1" id="footerIconLily" src="" alt="lily decoration" width="40" height="40" loading="lazy" />
+    <img class="footer-icon f2" id="footerIconCrown" src="" alt="crown decoration" width="40" height="40" loading="lazy" />
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <img id="footerLogo" src="" alt="Cozy Pals logo" width="60" height="60" loading="lazy" />
+          <h3>Cozy Pals</h3>
+          <p class="slogan">Little Friends, Lasting Memories.</p>
+          <p class="domain">www.cozypals.id</p>
+        </div>
+        <!-- Quick links -->
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Jl. Jend. Sudirman No. 12, Balikpapan</li>
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/628123456789" target="_blank" rel="noopener">08123456789</a></li>
+            <li><i class="fa-regular fa-envelope"></i> <a href="mailto:cozypals@gmail.com">cozypals@gmail.com</a></li>
+            <li><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com/cozy.pals" target="_blank" rel="noopener">@cozy.pals</a></li>
+          </ul>
+        </div>
+        <!-- Payments & social -->
+        <div>
+          <h4>Payments</h4>
+          <p style="font-size:0.85rem;">Bank Transfer · QRIS · GoPay · OVO · DANA</p>
+          <h4 style="margin-top:16px;">Follow Us</h4>
+          <ul>
+            <li><a href="https://instagram.com/cozy.pals" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+            <li><a href="https://wa.me/628123456789" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Cozy Pals. All rights reserved.</p>
+        <p class="disclaimer">Character-inspired handmade crochet creations. All characters belong to their respective owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="drawer-close" id="cartClose" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Populated by JS -->
+    </div>
+    <div class="drawer-footer">
+      <div class="free-ship-notice" id="freeShipNotice"></div>
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">Rp 0</span>
+      </div>
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cartTotal">Rp 0</span>
+      </div>
+      <div class="drawer-actions">
+        <button class="btn btn-outline" id="clearCartBtn" style="flex:1;">Clear</button>
+        <button class="btn btn-primary" id="checkoutBtn" style="flex:2;">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== WISHLIST MODAL ===== -->
+  <div class="modal-overlay" id="wishlistModal">
+    <div class="modal-box">
+      <button class="modal-close" id="wishlistClose" aria-label="Close wishlist">&times;</button>
+      <h2>Your Wishlist</h2>
+      <div class="wishlist-items" id="wishlistItems"></div>
+    </div>
+  </div>
+
+  <!-- ===== QUICK VIEW MODAL ===== -->
+  <div class="modal-overlay" id="quickViewModal">
+    <div class="modal-box">
+      <button class="modal-close" id="quickViewClose" aria-label="Close quick view">&times;</button>
+      <div class="quickview-grid" id="quickViewContent">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CHECKOUT MODAL ===== -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal-box">
+      <button class="modal-close" id="checkoutClose" aria-label="Close checkout">&times;</button>
+      <h2>Checkout</h2>
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="checkoutName">Name</label>
+            <input type="text" id="checkoutName" required placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="checkoutPhone">Phone</label>
+            <input type="tel" id="checkoutPhone" required placeholder="08xxxxxxxxxx" />
+          </div>
+          <div class="form-group full">
+            <label for="checkoutAddress">Address</label>
+            <input type="text" id="checkoutAddress" required placeholder="Street, number, city" />
+          </div>
+          <div class="form-group">
+            <label for="checkoutCity">City</label>
+            <input type="text" id="checkoutCity" required placeholder="City" />
+          </div>
+          <div class="form-group">
+            <label for="checkoutNotes">Notes</label>
+            <input type="text" id="checkoutNotes" placeholder="Optional" />
+          </div>
+          <div class="form-group full">
+            <label>Payment Method</label>
+            <select id="checkoutPayment">
+              <option value="Bank Transfer">Bank Transfer</option>
+              <option value="QRIS">QRIS</option>
+              <option value="E-wallet">E-wallet (GoPay/OVO/DANA)</option>
+            </select>
+          </div>
+        </div>
+        <div class="checkout-summary" id="checkoutSummary"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Place Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== ORDER SUCCESS MODAL ===== -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-box" style="text-align:center; max-width:480px;">
+      <button class="modal-close" id="successClose" aria-label="Close success modal">&times;</button>
+      <i class="fa-solid fa-circle-check" style="font-size:3rem; color:var(--sage-green); margin-bottom:12px;"></i>
+      <h2>Order Placed!</h2>
+      <p id="successOrderNumber" style="font-weight:800; margin:10px 0; color:var(--dusty-rose);"></p>
+      <p>Thank you for your order. We will contact you shortly on WhatsApp to confirm details and payment.</p>
+      <button class="btn btn-primary" id="successOk" style="margin-top:16px;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- ===== SHIPPING INFO MODAL ===== -->
+  <div class="modal-overlay" id="shippingModal">
+    <div class="modal-box" style="max-width:520px;">
+      <button class="modal-close" id="shippingClose" aria-label="Close shipping info">&times;</button>
+      <h2>Shipping Information</h2>
+      <p>We offer free shipping for orders over <strong>Rp 1.000.000</strong> within Indonesia.</p>
+      <p>Orders are processed within 2–3 business days. Handmade items may take 3–7 days depending on complexity.</p>
+      <p>We ship via reliable couriers (JNE, J&amp;T, SiCepat) with tracking provided.</p>
+      <p>For international shipping, please contact us on WhatsApp.</p>
+    </div>
+  </div>
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ===== CHAT WIDGET ===== -->
+  <button class="chat-toggle" id="chatToggle" aria-label="Open live chat">
+    <img id="chatIcon" src="" alt="Cozy Pals yarn chat icon" width="32" height="32" loading="lazy" />
+  </button>
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <h4><i class="fa-solid fa-robot"></i> Cozy Pals Assistant</h4>
+      <button id="chatClose" aria-label="Close chat" style="color:white; font-size:1.2rem; background:none; border:none; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">Hello! 👋 Welcome to Cozy Pals. How can we help you today?</div>
+    </div>
+    <div class="chat-quick-replies" id="chatQuickReplies">
+      <button data-reply="Shipping info">Shipping info</button>
+      <button data-reply="Custom order">Custom order</button>
+      <button data-reply="Opening hours">Opening hours</button>
+      <button data-reply="Payment methods">Payment methods</button>
+      <button data-reply="Talk to us on WhatsApp">Talk to us on WhatsApp</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="Type a message…" aria-label="Chat message" />
+      <button id="chatSend" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+      <a href="https://wa.me/628123456789" target="_blank" rel="noopener" style="background:var(--sage-green); color:white; width:40px; height:40px; border-radius:50%; display:grid; place-items:center; flex-shrink:0;"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <!-- ==================== HTML END ==================== -->
+
+  <!-- ==================== JAVASCRIPT START ==================== -->
+  <script>
+    // ======================================================================
+    // CHANGE YOUR IMAGE FILE NAMES HERE
+    // All images are .jpeg files in the "images/" folder.
+    // Edit only the paths below to update every image on the website.
+    // ======================================================================
+    const IMAGES = {
+      logo: "logo-cozypals.jpeg",
+      banner: "banner-floral.jpeg",
+      crown: "icon-crown.jpeg",
+      lily: "icon-lily.jpeg",
+      bow: "icon-bow.jpeg",
+      rose: "icon-rose.jpeg",
+      butterfly: "icon-butterfly.jpeg",
+      yarn: "icon-yarn.jpeg"
+    };
+
+    // ======================================================================
+    // FALLBACK IMAGE HANDLER
+    // If an image file is missing, show a pastel placeholder with an emoji.
+    // ======================================================================
+    function fallbackImage(el, emoji) {
+      el.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400">
+        <rect width="400" height="400" fill="#F9E4EA"/>
+        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-size="120">${emoji || "🧸"}</text>
+      </svg>`;
+      el.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    // Apply the IMAGES object to all main images and attach fallbacks
+    document.addEventListener("DOMContentLoaded", function () {
+      // Favicon
+      const favicon = document.getElementById("dynamic-favicon");
+      if (favicon) favicon.href = IMAGES.logo;
+
+      // Navbar logo
+      const navbarLogo = document.getElementById("navbarLogo");
+      navbarLogo.src = IMAGES.logo;
+      navbarLogo.onerror = () => fallbackImage(navbarLogo, "🧸");
+
+      // Hero logo (large, right side)
+      const heroLogo = document.getElementById("heroLogo");
+      heroLogo.src = IMAGES.logo;
+      heroLogo.onerror = () => fallbackImage(heroLogo, "🧸");
+
+      // Floating stickers
+      const stickerMap = {
+        stickerCrown: { src: IMAGES.crown, emoji: "👑" },
+        stickerLily: { src: IMAGES.lily, emoji: "🌷" },
+        stickerBow: { src: IMAGES.bow, emoji: "🎀" },
+        stickerRose: { src: IMAGES.rose, emoji: "🌹" },
+        stickerButterfly: { src: IMAGES.butterfly, emoji: "🦋" }
+      };
+      Object.keys(stickerMap).forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.src = stickerMap[id].src;
+        el.onerror = () => fallbackImage(el, stickerMap[id].emoji);
+      });
+
+      // About logo
+      const aboutLogo = document.getElementById("aboutLogo");
+      aboutLogo.src = IMAGES.logo;
+      aboutLogo.onerror = () => fallbackImage(aboutLogo, "🧸");
+
+      // Footer logo
+      const footerLogo = document.getElementById("footerLogo");
+      footerLogo.src = IMAGES.logo;
+      footerLogo.onerror = () => fallbackImage(footerLogo, "🧸");
+
+      // Footer banner strip
+      const footerBanner = document.getElementById("footerBanner");
+      footerBanner.src = IMAGES.banner;
+      footerBanner.onerror = () => fallbackImage(footerBanner, "🌸");
+
+      // Newsletter decorations
+      const newsletterLily = document.getElementById("newsletterLily");
+      newsletterLily.src = IMAGES.lily;
+      newsletterLily.onerror = () => fallbackImage(newsletterLily, "🌷");
+
+      const newsletterButterfly = document.getElementById("newsletterButterfly");
+      newsletterButterfly.src = IMAGES.butterfly;
+      newsletterButterfly.onerror = () => fallbackImage(newsletterButterfly, "🦋");
+
+      // Footer decorations
+      const footerIconLily = document.getElementById("footerIconLily");
+      footerIconLily.src = IMAGES.lily;
+      footerIconLily.onerror = () => fallbackImage(footerIconLily, "🌷");
+
+      const footerIconCrown = document.getElementById("footerIconCrown");
+      footerIconCrown.src = IMAGES.crown;
+      footerIconCrown.onerror = () => fallbackImage(footerIconCrown, "👑");
+
+      // Chat icon
+      const chatIcon = document.getElementById("chatIcon");
+      chatIcon.src = IMAGES.yarn;
+      chatIcon.onerror = () => fallbackImage(chatIcon, "🧶");
+    });
+
+    // ======================================================================
+    // PRODUCT DATA – 20 crochet dolls + custom order
+    // Prices in Rupiah (IDR). Sizes add to the base price.
+    // ======================================================================
+    const products = [
+      {
+        id: 1,
+        name: "Winnie the Pooh",
+        category: "Cartoon Classics",
+        price: 200000,
+        image: "winnie-the-pooh.jpeg",
+        description: "A honey-loving bear crocheted with soft yellow yarn, perfect for cuddles.",
+        colors: ["#F5C542", "#C0577A", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 2,
+        name: "Hello Kitty",
+        category: "Sanrio & Kawaii",
+        price: 170000,
+        image: "hello-kitty.jpeg",
+        description: "Adorable white kitty with a red bow, handmade with love and soft yarn.",
+        colors: ["#FFFFFF", "#F9E4EA", "#C0577A"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: "New"
+      },
+      {
+        id: 3,
+        name: "Bambi",
+        category: "Storybook Friends",
+        price: 150000,
+        image: "bambi.jpeg",
+        description: "A gentle fawn with soft brown yarn and sweet embroidered eyes.",
+        colors: ["#C49A6C", "#F9E4EA", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.7,
+        badge: null
+      },
+      {
+        id: 4,
+        name: "Miffy",
+        category: "Storybook Friends",
+        price: 195000,
+        image: "miffy.jpeg",
+        description: "The classic little white bunny, soft and huggable, ready for adventures.",
+        colors: ["#FFFFFF", "#A9C8E8", "#F9E4EA"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.6,
+        badge: null
+      },
+      {
+        id: 5,
+        name: "My Melody",
+        category: "Sanrio & Kawaii",
+        price: 115000,
+        image: "my-melody.jpeg",
+        description: "Sweet pink hooded bunny with a soft pastel palette and cute details.",
+        colors: ["#F9E4EA", "#FFFFFF", "#C0577A"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 6,
+        name: "Kuromi",
+        category: "Sanrio & Kawaii",
+        price: 120000,
+        image: "kuromi.jpeg",
+        description: "Mischievous yet adorable black-and-white jester bunny with a purple bow.",
+        colors: ["#4A3B40", "#FFFFFF", "#A9C8E8"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: "New"
+      },
+      {
+        id: 7,
+        name: "Snoopy",
+        category: "Cartoon Classics",
+        price: 150000,
+        image: "snoopy.jpeg",
+        description: "The world-famous beagle, crocheted with white and black soft yarn.",
+        colors: ["#FFFFFF", "#4A3B40", "#D4AF37"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 8,
+        name: "Tweety",
+        category: "Cartoon Classics",
+        price: 175000,
+        image: "tweety.jpeg",
+        description: "A cheerful yellow canary with big eyes and a sweet expression.",
+        colors: ["#F5C542", "#F9E4EA", "#FFFFFF"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.5,
+        badge: null
+      },
+      {
+        id: 9,
+        name: "Moomin",
+        category: "Storybook Friends",
+        price: 140000,
+        image: "moomin.jpeg",
+        description: "The beloved white hippopotamus-like troll from Moomin Valley.",
+        colors: ["#FFFFFF", "#A9C8E8", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: null
+      },
+      {
+        id: 10,
+        name: "Little My (Moomin)",
+        category: "Storybook Friends",
+        price: 135000,
+        image: "little-my.jpeg",
+        description: "Feisty and tiny little My, with her signature orange dress and topknot.",
+        colors: ["#C0577A", "#F5C542", "#FFFFFF"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.6,
+        badge: "New"
+      },
+      {
+        id: 11,
+        name: "Baymax",
+        category: "Cartoon Classics",
+        price: 150000,
+        image: "baymax.jpeg",
+        description: "Your personal healthcare companion, soft and squishy in white yarn.",
+        colors: ["#FFFFFF", "#F9E4EA", "#A9C8E8"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 12,
+        name: "Garfield",
+        category: "Cartoon Classics",
+        price: 125000,
+        image: "garfield.jpeg",
+        description: "The lazy orange tabby with a love for lasagna, crocheted with character.",
+        colors: ["#F5C542", "#4A3B40", "#FFFFFF"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.7,
+        badge: null
+      },
+      {
+        id: 13,
+        name: "Tom & Jerry",
+        category: "Cartoon Classics",
+        price: 350000,
+        image: "tom-and-jerry.jpeg",
+        description: "The classic cat-and-mouse duo, sold as a set, handmade with love.",
+        colors: ["#A9C8E8", "#C49A6C", "#F9E4EA"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: "New"
+      },
+      {
+        id: 14,
+        name: "Paddington Bear",
+        category: "Bears & Animals",
+        price: 145000,
+        image: "paddington-bear.jpeg",
+        description: "A polite little bear from Peru, complete with his blue duffle coat.",
+        colors: ["#C49A6C", "#A9C8E8", "#C0577A"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 15,
+        name: "Alice in Wonderland",
+        category: "Storybook Friends",
+        price: 160000,
+        image: "alice-in-wonderland.jpeg",
+        description: "The curious dreamer in her blue dress and white apron, ready for tea time.",
+        colors: ["#A9C8E8", "#FFFFFF", "#F9E4EA"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.7,
+        badge: null
+      },
+      {
+        id: 16,
+        name: "Teddy (Mr. Bean)",
+        category: "Bears & Animals",
+        price: 100000,
+        image: "teddy-mr-bean.jpeg",
+        description: "The iconic brown teddy bear with a sweet expression and soft body.",
+        colors: ["#C49A6C", "#F9E4EA", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.6,
+        badge: null
+      },
+      {
+        id: 17,
+        name: "Pingu",
+        category: "Cartoon Classics",
+        price: 125000,
+        image: "pingu.jpeg",
+        description: "The cheeky little penguin from the South Pole, soft and playful.",
+        colors: ["#4A3B40", "#FFFFFF", "#F5C542"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.5,
+        badge: "New"
+      },
+      {
+        id: 18,
+        name: "Strawberry Shortcake",
+        category: "Cartoon Classics",
+        price: 470000,
+        image: "strawberry-shortcake.jpeg",
+        description: "Sweet and berry-scented, with a strawberry hat and cute pink dress.",
+        colors: ["#C0577A", "#F9E4EA", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: null
+      },
+      {
+        id: 19,
+        name: "Care Bear",
+        category: "Bears & Animals",
+        price: 155000,
+        image: "care-bear.jpeg",
+        description: "A cheerful pastel bear with a heart-shaped tummy, spreading joy.",
+        colors: ["#F9E4EA", "#A9C8E8", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.9,
+        badge: "Best Seller"
+      },
+      {
+        id: 20,
+        name: "We Bare Bears",
+        category: "Cartoon Classics",
+        price: 180000,
+        image: "we-bare-bears.jpeg",
+        description: "The lovable bear stack – Grizzly, Panda, and Ice Bear – handmade as a trio.",
+        colors: ["#C49A6C", "#FFFFFF", "#4A3B40"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 4.8,
+        badge: null
+      },
+      {
+        id: 21,
+        name: "Custom Order",
+        category: "Custom Order",
+        price: 1200000-1000000,
+        image: "custom-order.jpeg",
+        description: "We can crochet any other character you love! Tell us your dream doll.",
+        colors: ["#F9E4EA", "#A9C8E8", "#8FAE8B"],
+        sizes: [
+          { label: "Small 15 cm", add: 0 },
+          { label: "Medium 25 cm", add: 40000 },
+          { label: "Large 40 cm", add: 80000 }
+        ],
+        rating: 5.0,
+        badge: "New"
+      }
+    ];
+
+    // ======================================================================
+    // STATE & STORAGE (localStorage with try/catch fallback)
+    // ======================================================================
+    let cart = [];
+    let wishlist = [];
+
+    function loadState() {
+      try {
+        cart = JSON.parse(localStorage.getItem("cozyPalsCart")) || [];
+        wishlist = JSON.parse(localStorage.getItem("cozyPalsWishlist")) || [];
+      } catch (e) {
+        cart = [];
+        wishlist = [];
+      }
+    }
+    function saveState() {
+      try {
+        localStorage.setItem("cozyPalsCart", JSON.stringify(cart));
+        localStorage.setItem("cozyPalsWishlist", JSON.stringify(wishlist));
+      } catch (e) {
+        // memory fallback – data stays in variables
+      }
+    }
+
+    // ======================================================================
+    // UTILITY: FORMAT RUPIAH
+    // ======================================================================
+    function formatRupiah(number) {
+      return "Rp " + number.toLocaleString("id-ID");
+    }
+
+    // ======================================================================
+    // UTILITY: TOAST NOTIFICATIONS
+    // ======================================================================
+    function showToast(message, type) {
+      const container = document.getElementById("toastContainer");
+      const toast = document.createElement("div");
+      toast.className = "toast";
+      const icon = type === "wishlist" ? "❤️" : type === "cart" ? "🛒" : "✅";
+      toast.innerHTML = `<span>${icon}</span> ${message}`;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 3000);
+    }
+
+    // ======================================================================
+    // PRODUCT GRID RENDERING
+    // ======================================================================
+    let visibleCount = 8;
+    let currentCategory = "all";
+    let currentSort = "popular";
+
+    function getFilteredProducts() {
+      let filtered = products.filter(p => {
+        if (currentCategory === "all") return true;
+        return p.category === currentCategory;
+      });
+      if (currentSort === "price-asc") {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (currentSort === "price-desc") {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (currentSort === "name-asc") {
+        filtered.sort((a, b) => a.name.localeCompare(b.name));
+      } else {
+        filtered.sort((a, b) => b.rating - a.rating);
+      }
+      return filtered;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const filtered = getFilteredProducts();
+      const toShow = filtered.slice(0, visibleCount);
+      grid.innerHTML = "";
+
+      if (toShow.length === 0) {
+        grid.innerHTML = `<p style="grid-column:1/-1; text-align:center; padding:40px; color:var(--dusty-rose); font-weight:700;">No products found in this category.</p>`;
+        document.getElementById("loadMoreWrap").style.display = "none";
+        return;
+      }
+
+      toShow.forEach(product => {
+        const card = document.createElement("div");
+        card.className = "product-card";
+        const isWished = wishlist.some(w => w.id === product.id);
+        const stars = "★".repeat(Math.round(product.rating)) + "☆".repeat(5 - Math.round(product.rating));
+        card.innerHTML = `
+          <div class="product-img-wrap">
+            <img src="${product.image}" alt="${product.name}" width="300" height="300" loading="lazy" onerror="fallbackImage(this, '🧸')" />
+            ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ""}
+            <button class="wishlist-btn ${isWished ? "active" : ""}" data-id="${product.id}" aria-label="Toggle wishlist">
+              <i class="fa-${isWished ? "solid" : "regular"} fa-heart"></i>
+            </button>
+            <button class="quick-add" data-id="${product.id}" aria-label="Add to cart">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="product-info">
+            <span class="product-category">${product.category}</span>
+            <h3 class="product-name">${product.name}</h3>
+            <p class="product-sub">${product.description.substring(0, 60)}…</p>
+            <div class="product-bottom">
+              <span class="product-price">${formatRupiah(product.price)}</span>
+              <span class="stars">${stars} ${product.rating}</span>
+            </div>
+            <div class="swatches">
+              ${product.colors.map(c => `<span class="swatch" style="background:${c};" title="${c}"></span>`).join("")}
+            </div>
+          </div>
+        `;
+        card.querySelector(".quick-add").addEventListener("click", (e) => {
+          e.stopPropagation();
+          openQuickView(product.id);
+        });
+        card.querySelector(".wishlist-btn").addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleWishlist(product.id);
+        });
+        card.addEventListener("click", () => openQuickView(product.id));
+        grid.appendChild(card);
+      });
+
+      const loadMoreWrap = document.getElementById("loadMoreWrap");
+      if (visibleCount >= filtered.length) {
+        loadMoreWrap.style.display = "none";
+      } else {
+        loadMoreWrap.style.display = "block";
+      }
+    }
+
+    // ======================================================================
+    // QUICK VIEW MODAL
+    // ======================================================================
+    let currentQuickViewProduct = null;
+    let selectedSizeIndex = 0;
+    let selectedColor = "";
+    let quickViewQty = 1;
+
+    function openQuickView(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+      currentQuickViewProduct = product;
+      selectedSizeIndex = 0;
+      selectedColor = product.colors[0];
+      quickViewQty = 1;
+
+      const modal = document.getElementById("quickViewModal");
+      const content = document.getElementById("quickViewContent");
+
+      function renderQuickView() {
+        const size = product.sizes[selectedSizeIndex];
+        const totalPrice = product.price + size.add;
+        content.innerHTML = `
+          <img src="${product.image}" alt="${product.name}" width="400" height="400" loading="lazy" onerror="fallbackImage(this, '🧸')" />
+          <div class="quickview-details">
+            <span class="product-category">${product.category}</span>
+            <h2>${product.name}</h2>
+            <div class="stars">${"★".repeat(Math.round(product.rating))} ${product.rating}</div>
+            <p style="font-size:0.9rem; color:#5c4a50; margin:8px 0;">${product.description}</p>
+            <p class="price" id="quickViewPrice">${formatRupiah(totalPrice)}</p>
+
+            <div class="option-row">
+              <label>Size</label>
+              <div class="option-btns" id="sizeOptions">
+                ${product.sizes.map((s, i) => `<button class="${i === selectedSizeIndex ? "selected" : ""}" data-index="${i}">${s.label}</button>`).join("")}
+              </div>
+            </div>
+
+            <div class="option-row">
+              <label>Color</label>
+              <div class="swatches" id="colorOptions">
+                ${product.colors.map(c => `<span class="swatch" style="background:${c}; width:24px; height:24px; ${c === selectedColor ? "box-shadow:0 0 0 2px var(--dusty-rose);" : ""}" data-color="${c}" title="${c}"></span>`).join("")}
+              </div>
+            </div>
+
+            <div class="option-row">
+              <label>Quantity</label>
+              <div class="qty-selector">
+                <button id="qvMinus">−</button>
+                <span id="qvQty">${quickViewQty}</span>
+                <button id="qvPlus">+</button>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+              <button class="btn btn-primary" id="qvAddToCart" style="flex:1;">Add to Cart</button>
+              <button class="btn btn-gold" id="qvWhatsApp" style="flex:1;"><i class="fa-brands fa-whatsapp"></i> Buy via WhatsApp</button>
+            </div>
+          </div>
+        `;
+
+        document.getElementById("sizeOptions").addEventListener("click", (e) => {
+          const btn = e.target.closest("button");
+          if (!btn) return;
+          selectedSizeIndex = parseInt(btn.dataset.index);
+          renderQuickView();
+        });
+
+        document.getElementById("colorOptions").addEventListener("click", (e) => {
+          const swatch = e.target.closest(".swatch");
+          if (!swatch) return;
+          selectedColor = swatch.dataset.color;
+          renderQuickView();
+        });
+
+        document.getElementById("qvMinus").addEventListener("click", () => {
+          if (quickViewQty > 1) quickViewQty--;
+          document.getElementById("qvQty").textContent = quickViewQty;
+        });
+        document.getElementById("qvPlus").addEventListener("click", () => {
+          quickViewQty++;
+          document.getElementById("qvQty").textContent = quickViewQty;
+        });
+
+        document.getElementById("qvAddToCart").addEventListener("click", () => {
+          addToCart(product.id, product.sizes[selectedSizeIndex].label, selectedColor, quickViewQty);
+          closeModal(modal);
+          openCart();
+        });
+
+        document.getElementById("qvWhatsApp").addEventListener("click", () => {
+          const size = product.sizes[selectedSizeIndex];
+          const total = (product.price + size.add) * quickViewQty;
+          const msg = `Hello Cozy Pals! I'd like to order:%0A- ${product.name}%0A- Size: ${size.label}%0A- Color: ${selectedColor}%0A- Qty: ${quickViewQty}%0A- Total: ${formatRupiah(total)}`;
+          window.open(`https://wa.me/628123456789?text=${msg}`, "_blank");
+        });
+      }
+
+      renderQuickView();
+      openModal(modal);
+    }
+
+    // ======================================================================
+    // WISHLIST FUNCTIONALITY
+    // ======================================================================
+    function toggleWishlist(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+      const index = wishlist.findIndex(w => w.id === productId);
+      if (index > -1) {
+        wishlist.splice(index, 1);
+        showToast(`${product.name} removed from wishlist`, "wishlist");
+      } else {
+        wishlist.push({ id: product.id, name: product.name, image: product.image, price: product.price });
+        showToast(`${product.name} added to wishlist`, "wishlist");
+      }
+      saveState();
+      updateCounters();
+      renderProducts();
+      renderWishlistModal();
+    }
+
+    function updateCounters() {
+      document.getElementById("cartCount").textContent = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("wishlistCount").textContent = wishlist.length;
+    }
+
+    function renderWishlistModal() {
+      const container = document.getElementById("wishlistItems");
+      if (wishlist.length === 0) {
+        container.innerHTML = `<p style="text-align:center; padding:20px; color:#7a6a70;">Your wishlist is empty. ❤️</p>`;
+        return;
+      }
+      container.innerHTML = wishlist.map(w => `
+        <div class="cart-item">
+          <img src="${w.image}" alt="${w.name}" width="70" height="70" loading="lazy" onerror="fallbackImage(this, '🧸')" />
+          <div class="cart-item-info">
+            <h4>${w.name}</h4>
+            <span class="product-price">${formatRupiah(w.price)}</span>
+          </div>
+          <button class="cart-item-remove" data-id="${w.id}" aria-label="Remove from wishlist"><i class="fa-solid fa-trash"></i></button>
+        </div>
+      `).join("");
+      container.querySelectorAll(".cart-item-remove").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = parseInt(btn.dataset.id);
+          wishlist = wishlist.filter(w => w.id !== id);
+          saveState();
+          updateCounters();
+          renderWishlistModal();
+          renderProducts();
+          showToast("Removed from wishlist", "wishlist");
+        });
+      });
+    }
+
+    // ======================================================================
+    // CART FUNCTIONALITY
+    // ======================================================================
+    function addToCart(productId, size, color, qty) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+      const sizeObj = product.sizes.find(s => s.label === size) || product.sizes[0];
+      const unitPrice = product.price + sizeObj.add;
+      const existing = cart.find(item => item.id === productId && item.size === size && item.color === color);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          image: product.image,
+          size: size,
+          color: color,
+          qty: qty,
+          unitPrice: unitPrice,
+          basePrice: product.price,
+          sizeAdd: sizeObj.add
+        });
+      }
+      saveState();
+      updateCounters();
+      renderCartDrawer();
+      showToast(`${product.name} added to cart`, "cart");
+    }
+
+    function renderCartDrawer() {
+      const container = document.getElementById("cartItems");
+      const subtotalEl = document.getElementById("cartSubtotal");
+      const totalEl = document.getElementById("cartTotal");
+      const freeShipEl = document.getElementById("freeShipNotice");
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p style="text-align:center; padding:30px; color:#7a6a70;">Your cart is empty. 🛍️</p>`;
+        subtotalEl.textContent = "Rp 0";
+        totalEl.textContent = "Rp 0";
+        freeShipEl.textContent = "";
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = cart.map((item, index) => {
+        const itemTotal = item.unitPrice * item.qty;
+        subtotal += itemTotal;
+        return `
+          <div class="cart-item">
+            <img src="${item.image}" alt="${item.name}" width="70" height="70" loading="lazy" onerror="fallbackImage(this, '🧸')" />
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <span class="item-meta">${item.size} · ${item.color}</span>
+              <div class="cart-item-qty">
+                <button data-index="${index}" data-action="minus" aria-label="Decrease quantity">−</button>
+                <span>${item.qty}</span>
+                <button data-index="${index}" data-action="plus" aria-label="Increase quantity">+</button>
+                <button class="cart-item-remove" data-index="${index}" data-action="remove" aria-label="Remove item"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+            <span class="cart-item-price">${formatRupiah(itemTotal)}</span>
+          </div>
+        `;
+      }).join("");
+
+      subtotalEl.textContent = formatRupiah(subtotal);
+      totalEl.textContent = formatRupiah(subtotal);
+
+      if (subtotal >= 1000000) {
+        freeShipEl.textContent = "🎉 You qualify for FREE shipping!";
+      } else {
+        const remaining = 1000000 - subtotal;
+        freeShipEl.textContent = `Add ${formatRupiah(remaining)} more for free shipping`;
+      }
+
+      container.querySelectorAll("button[data-action]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const index = parseInt(btn.dataset.index);
+          const action = btn.dataset.action;
+          if (action === "plus") {
+            cart[index].qty++;
+          } else if (action === "minus") {
+            if (cart[index].qty > 1) cart[index].qty--;
+            else cart.splice(index, 1);
+          } else if (action === "remove") {
+            cart.splice(index, 1);
+          }
+          saveState();
+          updateCounters();
+          renderCartDrawer();
+        });
+      });
+    }
+
+    // ======================================================================
+    // MODAL OPEN/CLOSE HELPERS
+    // ======================================================================
+    function openModal(modal) {
+      modal.classList.add("show");
+    }
+    function closeModal(modal) {
+      modal.classList.remove("show");
+    }
+
+    // ======================================================================
+    // CART DRAWER OPEN/CLOSE
+    // ======================================================================
+    function openCart() {
+      document.getElementById("cartDrawer").classList.add("open");
+      document.getElementById("cartOverlay").classList.add("show");
+      renderCartDrawer();
+    }
+    function closeCart() {
+      document.getElementById("cartDrawer").classList.remove("open");
+      document.getElementById("cartOverlay").classList.remove("show");
+    }
+
+    // ======================================================================
+    // CHECKOUT
+    // ======================================================================
+    function openCheckout() {
+      if (cart.length === 0) {
+        showToast("Your cart is empty. Add some dolls first!");
+        return;
+      }
+      closeCart();
+      let summaryHTML = "";
+      let subtotal = 0;
+      cart.forEach(item => {
+        const itemTotal = item.unitPrice * item.qty;
+        subtotal += itemTotal;
+        summaryHTML += `<p>${item.name} (${item.size}, ${item.color}) × ${item.qty} = ${formatRupiah(itemTotal)}</p>`;
+      });
+      summaryHTML += `<hr style="margin:8px 0;" /><p><strong>Total: ${formatRupiah(subtotal)}</strong></p>`;
+      document.getElementById("checkoutSummary").innerHTML = summaryHTML;
+      openModal(document.getElementById("checkoutModal"));
+    }
+
+    // ======================================================================
+    // FILTER & SORT EVENTS
+    // ======================================================================
+    document.getElementById("filterButtons").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentCategory = btn.dataset.category;
+      visibleCount = 8;
+      renderProducts();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      currentSort = e.target.value;
+      visibleCount = 8;
+      renderProducts();
+    });
+
+    document.getElementById("loadMoreBtn").addEventListener("click", () => {
+      visibleCount += 4;
+      renderProducts();
+    });
+
+    // Collections cards – scroll to shop & apply filter
+    document.querySelectorAll(".collection-card").forEach(card => {
+      card.addEventListener("click", () => {
+        const category = card.dataset.category;
+        document.querySelectorAll(".filter-btn").forEach(b => {
+          b.classList.toggle("active", b.dataset.category === category);
+        });
+        currentCategory = category;
+        visibleCount = 8;
+        renderProducts();
+        document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    // ======================================================================
+    // SEARCH FUNCTIONALITY
+    // ======================================================================
+    const searchInput = document.getElementById("searchInput");
+    const searchSuggestions = document.getElementById("searchSuggestions");
+
+    searchInput.addEventListener("input", () => {
+      const query = searchInput.value.trim().toLowerCase();
+      if (query.length === 0) {
+        searchSuggestions.classList.remove("show");
+        return;
+      }
+      const matches = products.filter(p => p.name.toLowerCase().includes(query));
+      if (matches.length === 0) {
+        searchSuggestions.innerHTML = `<div style="color:#999;">No results found</div>`;
+      } else {
+        searchSuggestions.innerHTML = matches.slice(0, 5).map(p =>
+          `<div data-id="${p.id}">${p.name} — ${formatRupiah(p.price)}</div>`
+        ).join("");
+      }
+      searchSuggestions.classList.add("show");
+    });
+
+    searchSuggestions.addEventListener("click", (e) => {
+      const item = e.target.closest("[data-id]");
+      if (!item) return;
+      const id = parseInt(item.dataset.id);
+      searchSuggestions.classList.remove("show");
+      searchInput.value = "";
+      openQuickView(id);
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".search-wrap")) {
+        searchSuggestions.classList.remove("show");
+      }
+    });
+
+    // ======================================================================
+    // TESTIMONIALS SLIDER
+    // ======================================================================
+    const testimonials = [
+      { name: "Amelia R.", city: "Jakarta", stars: 5, text: "The cutest handmade doll I've ever seen! The stitching is perfect and it feels so soft. My daughter loves it." },
+      { name: "Budi S.", city: "Surabaya", stars: 5, text: "Ordered a custom Totoro for my girlfriend. The attention to detail is amazing. Highly recommend Cozy Pals!" },
+      { name: "Citra W.", city: "Bandung", stars: 4, text: "Beautiful craftsmanship and lovely packaging. Shipping was fast too. Will definitely order again." },
+      { name: "Dian P.", city: "Yogyakarta", stars: 5, text: "I bought the Winnie the Pooh for my nephew's birthday. He hasn't put it down since. Thank you Cozy Pals!" },
+      { name: "Eka M.", city: "Balikpapan", stars: 5, text: "Supporting local handmade artists is important to me. The quality is outstanding and the doll is adorable." },
+      { name: "Fajar H.", city: "Makassar", stars: 4, text: "Very happy with my purchase. The doll looks exactly like the photo. Customer service was friendly too." }
+    ];
+
+    let currentTestimonial = 0;
+    const sliderDots = document.getElementById("sliderDots");
+    const sliderContainer = document.getElementById("testimonialSlider");
+    let autoplayInterval;
+
+    function renderTestimonials() {
+      sliderContainer.querySelectorAll(".testimonial-slide").forEach(el => el.remove());
+      const nav = sliderContainer.querySelector(".slider-nav");
+      testimonials.forEach((t, i) => {
+        const slide = document.createElement("div");
+        slide.className = "testimonial-slide" + (i === currentTestimonial ? " active" : "");
+        slide.innerHTML = `
+          <div class="stars">${"★".repeat(t.stars)}${"☆".repeat(5 - t.stars)}</div>
+          <blockquote>“${t.text}”</blockquote>
+          <cite>— ${t.name}, ${t.city}</cite>
+        `;
+        sliderContainer.insertBefore(slide, nav);
+      });
+
+      sliderDots.innerHTML = testimonials.map((_, i) =>
+        `<span class="dot ${i === currentTestimonial ? "active" : ""}" data-index="${i}"></span>`
+      ).join("");
+
+      sliderDots.querySelectorAll(".dot").forEach(dot => {
+        dot.addEventListener("click", () => {
+          currentTestimonial = parseInt(dot.dataset.index);
+          renderTestimonials();
+          resetAutoplay();
+        });
+      });
+    }
+
+    function nextTestimonial() {
+      currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+      renderTestimonials();
+    }
+    function prevTestimonial() {
+      currentTestimonial = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
+      renderTestimonials();
+    }
+
+    function resetAutoplay() {
+      clearInterval(autoplayInterval);
+      autoplayInterval = setInterval(nextTestimonial, 5000);
+    }
+
+    document.getElementById("prevTestimonial").addEventListener("click", () => {
+      prevTestimonial();
+      resetAutoplay();
+    });
+    document.getElementById("nextTestimonial").addEventListener("click", () => {
+      nextTestimonial();
+      resetAutoplay();
+    });
+
+    // ======================================================================
+    // FAQ ACCORDION
+    // ======================================================================
+    const faqs = [
+      { q: "What materials do you use?", a: "We use soft, high-quality acrylic and cotton yarn, with hypoallergenic polyester fiberfill stuffing. All materials are safe for children." },
+      { q: "How long does shipping take?", a: "Orders are processed within 2–3 business days. Delivery within Indonesia takes 2–5 days depending on your location. Free shipping over Rp 300.000." },
+      { q: "Can I request a custom character?", a: "Absolutely! We love custom orders. Fill out the Custom Order form or message us on WhatsApp with your character idea." },
+      { q: "How do I care for my crochet doll?", a: "Gently hand-wash with mild soap and cold water. Do not wring or tumble dry. Lay flat to dry in shade. Brush lightly to fluff." },
+      { q: "What payment methods do you accept?", a: "Bank Transfer (BCA, Mandiri), QRIS, and e-wallets (GoPay, OVO, DANA)." },
+      { q: "What is your return policy?", a: "If you receive a damaged item, please contact us within 48 hours with photos. Custom orders are non-refundable unless defective." }
+    ];
+
+    const faqList = document.getElementById("faqList");
+    faqs.forEach((faq, i) => {
+      const item = document.createElement("div");
+      item.className = "faq-item";
+      item.innerHTML = `
+        <button class="faq-question" aria-expanded="false">
+          ${faq.q}
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">${faq.a}</div>
+      `;
+      faqList.appendChild(item);
+    });
+
+    faqList.addEventListener("click", (e) => {
+      const btn = e.target.closest(".faq-question");
+      if (!btn) return;
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach(i => {
+        i.classList.remove("open");
+        i.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        item.classList.add("open");
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    // ======================================================================
+    // NEWSLETTER
+    // ======================================================================
+    document.getElementById("newsletterForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const email = document.getElementById("newsletterEmail").value.trim();
+      if (!email.includes("@") || !email.includes(".")) {
+        showToast("Please enter a valid email address");
+        return;
+      }
+      document.getElementById("newsletterMsg").textContent = "🎉 Thank you for subscribing! Check your inbox soon.";
+      document.getElementById("newsletterEmail").value = "";
+      showToast("Subscribed successfully!");
+    });
+
+    // ======================================================================
+    // CONTACT FORM
+    // ======================================================================
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contactName").value.trim();
+      const email = document.getElementById("contactEmail").value.trim();
+      const message = document.getElementById("contactMessage").value.trim();
+      if (!name || !email || !message) {
+        showToast("Please fill in all fields");
+        return;
+      }
+      showToast("Message sent! We'll reply soon.");
+      document.getElementById("contactForm").reset();
+    });
+
+    // ======================================================================
+    // CUSTOM ORDER FORM (WhatsApp)
+    // ======================================================================
+    document.getElementById("customOrderForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("customName").value.trim();
+      const phone = document.getElementById("customPhone").value.trim();
+      const character = document.getElementById("customCharacter").value.trim();
+      const size = document.getElementById("customSize").value;
+      const color = document.getElementById("customColor").value.trim();
+      const notes = document.getElementById("customNotes").value.trim();
+      if (!name || !phone || !character) {
+        showToast("Please fill in the required fields");
+        return;
+      }
+      const message = `Hello Cozy Pals! I'd like to request a custom order:%0A%0AName: ${name}%0AWhatsApp: ${phone}%0ACharacter: ${character}%0ASize: ${size}%0AColor: ${color || "No preference"}%0ANotes: ${notes || "None"}`;
+      window.open(`https://wa.me/628123456789?text=${message}`, "_blank");
+      showToast("Opening WhatsApp…");
+    });
+
+    // ======================================================================
+    // OPEN/CLOSED BADGE (Asia/Makassar timezone)
+    // ======================================================================
+    function updateOpenBadge() {
+      const now = new Date();
+      const makassarTime = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Makassar" }));
+      const day = makassarTime.getDay();
+      const hours = makassarTime.getHours();
+      const minutes = makassarTime.getMinutes();
+      const currentTime = hours * 60 + minutes;
+
+      let open = false;
+      if (day >= 1 && day <= 6) {
+        open = currentTime >= 9 * 60 && currentTime < 20 * 60;
+      } else if (day === 0) {
+        open = currentTime >= 10 * 60 && currentTime < 18 * 60;
+      }
+
+      const badge = document.getElementById("openBadge");
+      if (open) {
+        badge.textContent = "● Open now";
+        badge.className = "open-badge open";
+      } else {
+        badge.textContent = "● Closed now";
+        badge.className = "open-badge closed";
+      }
+    }
+    setInterval(updateOpenBadge, 60000);
+    updateOpenBadge();
+
+    // ======================================================================
+    // LIVE CHAT WIDGET
+    // ======================================================================
+    const chatWindow = document.getElementById("chatWindow");
+    const chatMessages = document.getElementById("chatMessages");
+    const chatInput = document.getElementById("chatInput");
+
+    function addChatMessage(text, sender) {
+      const msg = document.createElement("div");
+      msg.className = `chat-msg ${sender}`;
+      msg.textContent = text;
+      chatMessages.appendChild(msg);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function showTypingIndicator() {
+      const typing = document.createElement("div");
+      typing.className = "chat-typing";
+      typing.id = "typingIndicator";
+      typing.textContent = "Cozy Pals is typing…";
+      chatMessages.appendChild(typing);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function hideTypingIndicator() {
+      const typing = document.getElementById("typingIndicator");
+      if (typing) typing.remove();
+    }
+
+    function botReply(userText) {
+      const lower = userText.toLowerCase();
+      let reply = "";
+      if (lower.includes("shipping") || lower.includes("delivery")) {
+        reply = "We offer free shipping for orders over Rp 1.000.000! Standard delivery takes 2–5 business days within Indonesia. 🚚";
+      } else if (lower.includes("custom") || lower.includes("order")) {
+        reply = "We love custom orders! Please fill out the Custom Order form or tell us the character, size, and colors you'd like. 🧶";
+      } else if (lower.includes("hour") || lower.includes("open") || lower.includes("close")) {
+        reply = "We're open Monday–Saturday 09:00–20:00 WITA, and Sunday 10:00–18:00 WITA. 🌸";
+      } else if (lower.includes("pay") || lower.includes("payment")) {
+        reply = "We accept Bank Transfer, QRIS, GoPay, OVO, and DANA. 💳";
+      } else if (lower.includes("whatsapp") || lower.includes("talk") || lower.includes("human")) {
+        reply = "You can reach us on WhatsApp at 08123456789 or click the green WhatsApp button below. 💬";
+      } else {
+        reply = "Thanks for your message! For quick help, you can use the quick replies below or chat with us on WhatsApp. 😊";
+      }
+      addChatMessage(reply, "bot");
+    }
+
+    document.getElementById("chatToggle").addEventListener("click", () => {
+      chatWindow.classList.toggle("open");
+    });
+    document.getElementById("chatClose").addEventListener("click", () => {
+      chatWindow.classList.remove("open");
+    });
+
+    document.getElementById("chatSend").addEventListener("click", () => {
+      const text = chatInput.value.trim();
+      if (!text) return;
+      addChatMessage(text, "user");
+      chatInput.value = "";
+      showTypingIndicator();
+      setTimeout(() => {
+        hideTypingIndicator();
+        botReply(text);
+      }, 900);
+    });
+
+    chatInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        document.getElementById("chatSend").click();
+      }
+    });
+
+    document.getElementById("chatQuickReplies").addEventListener("click", (e) => {
+      const btn = e.target.closest("button");
+      if (!btn) return;
+      const reply = btn.dataset.reply;
+      addChatMessage(reply, "user");
+      showTypingIndicator();
+      setTimeout(() => {
+        hideTypingIndicator();
+        botReply(reply);
+      }, 700);
+    });
+
+    // ======================================================================
+    // BACK TO TOP
+    // ======================================================================
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 400) {
+        backToTop.classList.add("show");
+      } else {
+        backToTop.classList.remove("show");
+      }
+    });
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // ======================================================================
+    // ACTIVE NAV LINK HIGHLIGHT ON SCROLL
+    // ======================================================================
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll(".nav-links a");
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 150;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute("id");
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === `#${current}`) {
+          link.classList.add("active");
+        }
+      });
+    });
+
+    // ======================================================================
+    // HAMBURGER MENU
+    // ======================================================================
+    document.getElementById("hamburgerBtn").addEventListener("click", () => {
+      document.getElementById("mobileMenu").classList.toggle("show");
+    });
+    document.querySelectorAll(".mobile-menu a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.remove("show");
+      });
+    });
+
+    // ======================================================================
+    // COUNT-UP ANIMATION FOR STATS
+    // ======================================================================
+    function animateCountUp(el) {
+      const target = parseInt(el.dataset.target);
+      let current = 0;
+      const step = Math.ceil(target / 80);
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) {
+          current = target;
+          clearInterval(timer);
+        }
+        el.textContent = current.toLocaleString("id-ID") + "+";
+      }, 25);
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCountUp(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll(".count-up").forEach(el => observer.observe(el));
+
+    // ======================================================================
+    // OPEN/CLOSE MODAL EVENTS
+    // ======================================================================
+    document.getElementById("wishlistToggle").addEventListener("click", () => {
+      renderWishlistModal();
+      openModal(document.getElementById("wishlistModal"));
+    });
+    document.getElementById("wishlistClose").addEventListener("click", () => {
+      closeModal(document.getElementById("wishlistModal"));
+    });
+
+    document.getElementById("cartToggle").addEventListener("click", openCart);
+    document.getElementById("cartClose").addEventListener("click", closeCart);
+    document.getElementById("cartOverlay").addEventListener("click", closeCart);
+    document.getElementById("clearCartBtn").addEventListener("click", () => {
+      cart = [];
+      saveState();
+      updateCounters();
+      renderCartDrawer();
+      showToast("Cart cleared");
+    });
+    document.getElementById("checkoutBtn").addEventListener("click", openCheckout);
+    document.getElementById("checkoutClose").addEventListener("click", () => {
+      closeModal(document.getElementById("checkoutModal"));
+    });
+
+    document.getElementById("quickViewClose").addEventListener("click", () => {
+      closeModal(document.getElementById("quickViewModal"));
+    });
+
+    document.getElementById("shippingInfoLink").addEventListener("click", (e) => {
+      e.preventDefault();
+      openModal(document.getElementById("shippingModal"));
+    });
+    document.getElementById("shippingClose").addEventListener("click", () => {
+      closeModal(document.getElementById("shippingModal"));
+    });
+
+    document.getElementById("successClose").addEventListener("click", () => {
+      closeModal(document.getElementById("successModal"));
+    });
+    document.getElementById("successOk").addEventListener("click", () => {
+      closeModal(document.getElementById("successModal"));
+      document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+    });
+
+    // ======================================================================
+    // CHECKOUT FORM SUBMISSION
+    // ======================================================================
+    document.getElementById("checkoutForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("checkoutName").value.trim();
+      const phone = document.getElementById("checkoutPhone").value.trim();
+      const address = document.getElementById("checkoutAddress").value.trim();
+      const city = document.getElementById("checkoutCity").value.trim();
+      const notes = document.getElementById("checkoutNotes").value.trim();
+      const payment = document.getElementById("checkoutPayment").value;
+      if (!name || !phone || !address || !city) {
+        showToast("Please complete all required fields");
+        return;
+      }
+
+      let subtotal = 0;
+      let itemsText = "";
+      cart.forEach(item => {
+        const itemTotal = item.unitPrice * item.qty;
+        subtotal += itemTotal;
+        itemsText += `- ${item.name} (${item.size}, ${item.color}) × ${item.qty} = ${formatRupiah(itemTotal)}%0A`;
+      });
+
+      const orderNumber = "CP-" + Date.now().toString().slice(-6);
+      const message = `Hello Cozy Pals! I'd like to place an order:%0A%0AOrder #: ${orderNumber}%0A%0A${itemsText}%0ATotal: ${formatRupiah(subtotal)}%0A%0AName: ${name}%0APhone: ${phone}%0AAddress: ${address}, ${city}%0ANotes: ${notes || "-"}%0APayment: ${payment}`;
+
+      window.open(`https://wa.me/628123456789?text=${message}`, "_blank");
+
+      cart = [];
+      saveState();
+      updateCounters();
+      renderCartDrawer();
+      closeModal(document.getElementById("checkoutModal"));
+      document.getElementById("successOrderNumber").textContent = `Order #: ${orderNumber}`;
+      openModal(document.getElementById("successModal"));
+    });
+
+    // ======================================================================
+    // ESC CLOSES MODALS
+    // ======================================================================
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeModal(document.getElementById("wishlistModal"));
+        closeModal(document.getElementById("quickViewModal"));
+        closeModal(document.getElementById("checkoutModal"));
+        closeModal(document.getElementById("successModal"));
+        closeModal(document.getElementById("shippingModal"));
+        closeCart();
+        chatWindow.classList.remove("open");
+      }
+    });
+
+    // ======================================================================
+    // INITIALISE EVERYTHING
+    // ======================================================================
+    loadState();
+    updateCounters();
+    renderProducts();
+    renderCartDrawer();
+    renderTestimonials();
+    resetAutoplay();
+    updateOpenBadge();
+
+    // ==================== JAVASCRIPT END ====================
+  </script>
+</body>
+</html>
